@@ -19,14 +19,21 @@
 
 ## Demo Results
 
-### Prompt: `dog.`
+### Success Case: Prompt `dog.`
 
-![dog result](results/dog_result.jpg)
+![dog result](results/success/dog_result.jpg)
+
+### Official Demo: Prompt `bear.`
+
+![bear result](results/success/demo_bear_result.jpg)
 
 ## Failure Case
 
-在裂缝图像样例上测试 `crack.`、`thin crack.`、`black line.` 等 prompt 时，模型存在明显误检和漏检问题。初步说明开放词汇检测模型在细长弱目标、低对比度缺陷场景下存在不稳定情况，后续可考虑结合专用裂缝检测模型、局部裁剪或任务微调进行改进。
+### Prompt: `crack.`
 
+![crack failure](results/failure/crack_mid_result.jpg)
+
+在裂缝图像样例上测试 `crack.`、`thin crack.`、`black line.` 等 prompt 时，模型存在明显误检和漏检问题。初步说明开放词汇检测模型在细长弱目标、低对比度缺陷场景下存在不稳定情况，后续可考虑结合专用裂缝检测模型、局部裁剪或任务微调进行改进。
 ## Tech Stack
 
 Python, PyTorch, OpenCV, HuggingFace Transformers, Grounding DINO, Segment Anything Model, Colab
